@@ -51,7 +51,7 @@ java -jar target/converter-1.0.0.jar
 `POST /api/convert`
 
 ```json
-{ "input": "<note><to>Amina</to></note>", "from": "xml", "to": "json", "xsd": "" }
+{ "input": "<note><to>simo</to></note>", "from": "xml", "to": "json", "xsd": "" }
 ```
 - `from`: `xml`, `json` or `yaml`
 - `to`: `xml`, `json`, `yaml` or `check`
