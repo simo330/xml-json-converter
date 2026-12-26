@@ -58,6 +58,29 @@ java -jar target/converter-1.0.0.jar
 - Success (200): `{ "output": "..." }`
 - Error (400): `{ "error": "..." }`
 
+## Quick test with curl
+These commands use Bash syntax (for example, Git Bash on Windows).
+
+XML to JSON:
+```bash
+curl -X POST http://localhost:8080/api/convert \
+  -H "Content-Type: application/json" \
+  -d '{"input":"<book><title>Clouds</title></book>","from":"xml","to":"json","xsd":""}'
+```
+JSON to XML:
+```bash
+curl -X POST http://localhost:8080/api/convert \
+  -H "Content-Type: application/json" \
+  -d '{"input":"{\"book\":{\"title\":\"Clouds\"}}","from":"json","to":"xml","xsd":""}'
+```
+
+## Testing checklist
+- Valid XML, JSON and YAML documents
+- Invalid XML and invalid JSON
+- XML that matches an XSD, and XML that does not
+- Empty input
+- Reverse conversion with the Swap button
+
 ## Conversion rules
 | XML | JSON |
 |---|---|
