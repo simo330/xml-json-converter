@@ -65,13 +65,13 @@ XML to JSON:
 ```bash
 curl -X POST http://localhost:8080/api/convert \
   -H "Content-Type: application/json" \
-  -d '{"input":"<book><title>Clouds</title></book>","from":"xml","to":"json","xsd":""}'
+  -d '{"input":"<student><name>Simo</name></student>","from":"xml","to":"json","xsd":""}'
 ```
 JSON to XML:
 ```bash
 curl -X POST http://localhost:8080/api/convert \
   -H "Content-Type: application/json" \
-  -d '{"input":"{\"book\":{\"title\":\"Clouds\"}}","from":"json","to":"xml","xsd":""}'
+  -d '{"input":"{\"student\":{\"name\":\"Simo\"}}","from":"json","to":"xml","xsd":""}'
 ```
 
 ## Testing checklist
