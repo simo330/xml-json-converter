@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XML, JSON and YAML converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>XML, JSON and YAML converter</h1>
+  <p>Paste a document or open a file, then convert it.</p>
+</header>
+<main>
+  <div class="panes">
+    <section class="pane">
+      <div class="bar">
+        <label>From <select id="from"><option value="xml">XML</option><option value="json">JSON</option><option value="yaml">YAML</option></select></label>
+        <label class="file">Open file<input type="file" id="file" accept=".xml,.json,.yaml,.yml"></label>
+      </div>
+      <textarea id="input" aria-label="Input" spellcheck="false" placeholder="Paste your document here"></textarea>
+    </section>
+    <section class="pane">
+      <div class="bar">
+        <label>To <select id="to"><option value="json">JSON</option><option value="xml">XML</option><option value="yaml">YAML</option></select></label>
+        <span><button id="copy">Copy</button> <button id="download">Download</button></span>
+      </div>
+      <textarea id="output" aria-label="Result" spellcheck="false" placeholder="The result appears here" readonly></textarea>
+    </section>
+  </div>
+  <div class="actions">
+    <button id="convert" class="main">Convert</button>
+    <button id="check">Check syntax</button>
+    <button id="swap">Swap</button>
+    <button id="clear">Clear</button>
+  </div>
+  <p id="msg" role="status"></p>
+  <details>
+    <summary>XSD schema (optional)</summary>
+    <label class="file">Open XSD file<input type="file" id="xsdFile" accept=".xsd"></label>
+    <textarea id="xsd" aria-label="XSD schema" spellcheck="false"></textarea>
+  </details>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
